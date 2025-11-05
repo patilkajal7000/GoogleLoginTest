@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "142479922589",
+    "project_id": "task-37fbb",
+    "storage_bucket": "task-37fbb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:142479922589:android:0f8ff8d6460f3965b80b74",
+        "android_client_info": {
+          "package_name": "com.logintask1"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "142479922589-l6hbd4ho6n0569lghq2fvosm84utll8d.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.logintask1",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "142479922589-e200fluuaj8m33i6ms7c782odh24nqce.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAjdeDqVouJyL5613dMiurs5Qfr7wKkKYM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "142479922589-e200fluuaj8m33i6ms7c782odh24nqce.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

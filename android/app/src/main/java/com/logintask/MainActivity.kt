@@ -1,4 +1,4 @@
-package com.logintask
+package com.logintask1
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate
